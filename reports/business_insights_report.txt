@@ -1,0 +1,47 @@
+
+========================================
+ E-COMMERCE BUSINESS INSIGHTS REPORT
+========================================
+
+1. DATASET OVERVIEW
+
+Total Transactions: 524878
+Total Countries: 38
+Total Products: 4026
+
+2. SALES PERFORMANCE
+
+Highest Revenue Country: United Kingdom
+Revenue from Top Country: 9001744.09
+
+Best-Selling Product: PAPER CRAFT , LITTLE BIRDIE
+Quantity Sold: 80995
+
+3. MONTHLY PERFORMANCE
+
+Best Performing Year and Month: (np.int64(2011), np.int64(11))
+Highest Monthly Revenue: 1503866.78
+
+4. CUSTOMER ANALYSIS
+
+Total Identified Customers: 4338
+Repeat Customers: 2845
+Repeat Customer Percentage: 65.58%
+
+5. ORDER ANALYSIS
+
+Total Orders: 19960
+Total Revenue: 10642110.80
+Average Order Value: 533.17
+
+6. BUSINESS RECOMMENDATIONS
+
+- Strengthen marketing in the highest-revenue country.
+- Maintain sufficient stock of best-selling products.
+- Introduce loyalty programmes for repeat customers.
+- Use product bundles and offers to increase order value.
+- Monitor monthly revenue to identify sales trends.
+
+========================================
+ END OF REPORT
+========================================
